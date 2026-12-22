@@ -16,7 +16,7 @@ I'm interested in the intersection of networking, security, and machine learning
 
 A reproducible study of machine-learning baselines on public network intrusion datasets (CICIDS2017 / UNSW-NB15), with attention to class imbalance, feature redundancy, and data leakage.
 
-**Status:** planning (started December 2026). Code and weekly logs will be published in a dedicated repository as the project develops.
+**Status:** Week 1 started (December 2026) — first CICIDS2017 sample downloaded and EDA done; no models trained yet. Code, data notes and weekly logs: [network-traffic-anomaly-detection](https://github.com/Maren714/network-traffic-anomaly-detection).
 
 ### 2. MACSATech: four-site enterprise network (Cisco Packet Tracer)
 
